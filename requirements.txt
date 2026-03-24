@@ -1,0 +1,8 @@
+streamlit
+streamlit-option-menu
+mediapipe
+opencv-python
+scikit-learn
+pandas
+numpy
+matplotlib
